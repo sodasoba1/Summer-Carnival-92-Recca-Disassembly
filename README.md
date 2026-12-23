@@ -1,5 +1,7 @@
 # Recca disassembly
 
+[![NES 100.00%](https://img.shields.io/badge/NES-100.00%25-brightgreen)](#progress)
+
 A commented, relocatable ca65 disassembly of the NES game **Summer Carnival '92: Recca**. It assembles to a byte-identical ROM.
 
 **No ROM is included.** You need your own dump; the maps, pictures, samples and tile graphics are cut out of it at build time. The game's code is here as commented assembly, and with it the small data: music, stage scripts, palettes, texts and the layout of the sprites.
@@ -9,6 +11,22 @@ A commented, relocatable ca65 disassembly of the NES game **Summer Carnival '92:
 | Expected ROM | 262,160 bytes. Any iNES or NES 2.0 header will do; the 262,144 bytes after it have the SHA-256 `86174a611f526c54e1b08fc102d0867e9f8d3edb564dfad845a12414216459ea` |
 | Result | NES 2.0 header, SHA-256 `b4197f6d0bb517d5144bfe799e1c03c9ff07048b72884a4487821f1711a59d25` |
 | Hardware | MMC3 (mapper 4), 128 KiB PRG, 128 KiB CHR |
+
+## Progress
+
+<!-- progress: tools/progress.py --write -->
+| Progress | | |
+|---|---:|---|
+| **NES ROM, byte for byte** | **100.00%** | 262,160 of 262,160 bytes |
+| **Routines and tables named** | **100.00%** | 2,655 of 2,655 |
+
+| What the program ROM holds | | Bytes | |
+|---|---:|---:|---|
+| Code | 22.57% | 29,581 | commented instructions |
+| Data | 57.29% | 75,086 | music, scripts, maps, sprites, tables |
+| Never used by the game | 20.15% | 26,405 | [leftovers](docs/LEFTOVERS.md), kept so that the ROM matches |
+
+<!-- end of progress -->
 
 ## Build
 
@@ -36,6 +54,7 @@ The result is `build/recca.nes`. `build/recca.dbg` holds all labels; load it in 
 | `make test` | the above, plus the source check, relocation, smoke, conversion and sound tests |
 | `make export` / `make import` | graphics as PNG, maps and their blocks for [Tiled](https://www.mapeditor.org) in `edit/`, and back ([MODDING](docs/MODDING.md)) |
 | `make sprites` | `edit/sprites/index.html`: every ship, enemy, boss, bullet and item with its name |
+| `python3 tools/progress.py` | measure the numbers under Progress; `--write` puts them into this file |
 | `python3 tools/watch_enemy.py NAME` | what one enemy or boss does, frame by frame, without an emulator |
 | `python3 tools/export_port.py A H N` | addresses and names, without code or data, for a port that translates the ROM, such as Recca NX |
 | `make extract` | write missing files under `assets/` (`python3 tools/extract.py --force` replaces edited ones) |

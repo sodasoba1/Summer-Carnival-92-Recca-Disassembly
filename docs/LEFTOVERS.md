@@ -1,6 +1,6 @@
 # Leftover bytes
 
-About 24 KB of the PRG ROM is never read by the game. Every such block is marked `; no reader found` in the source and kept, so that the ROM stays identical. Those with a known content are described where they are; this page covers the large blocks at the ends of the banks.
+About 26 KB of the PRG ROM is never read by the game. Every such block is marked `; no reader found` in the source and kept, so that the ROM stays identical. Those with a known content are described where they are; this page covers the large blocks at the ends of the banks.
 
 "No reader found" means: no code or table refers to the block, and no run in the headless core touched it.
 
