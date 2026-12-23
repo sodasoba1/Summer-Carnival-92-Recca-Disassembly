@@ -1,0 +1,26 @@
+# Checks the source without a ROM: no build, no hash comparison.
+# Runs only when started by hand on the Actions page. To check every push and
+# pull request, add "push:" and "pull_request:" below "on:".
+name: Source check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No game data in the repository
+        run: |
+          if git ls-files | grep -iE '^(original|assets|build|edit)/|\.(nes|bin|sav|png|tmj)$'; then
+            echo "These files hold parts of the game and must not be committed."
+            exit 1
+          fi
+      - name: Pointers and labels
+        run: python3 tools/check_source.py
+      - name: Scripts compile
+        run: python3 -m py_compile tools/*.py

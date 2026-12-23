@@ -1,0 +1,9 @@
+# Hold Select while the title screen fades out: sound test. Then play song 1.
+# python3 tools/headless_run.py build/recca.nes --route routes/sound_test.txt --frames N --out build/log.json
+700 A
+720 A+SELECT
+850 -
+900 RIGHT
+910 -
+950 A
+960 -

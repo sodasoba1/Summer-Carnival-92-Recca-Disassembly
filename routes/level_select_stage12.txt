@@ -1,0 +1,33 @@
+# Hidden stage select in the sound test: hold A+B+Start, press Select 11 times, start the
+# ending. Map 22 loads after the staff roll, near frame 14,000.
+# python3 tools/headless_run.py build/recca.nes --route routes/level_select_stage12.txt --frames N --out build/log.json
+700 A+B+START
+720 A+B+START+SELECT
+800 A+B+START
+850 A+B+START+SELECT
+860 A+B+START
+870 A+B+START+SELECT
+880 A+B+START
+890 A+B+START+SELECT
+900 A+B+START
+910 A+B+START+SELECT
+920 A+B+START
+930 A+B+START+SELECT
+940 A+B+START
+950 A+B+START+SELECT
+960 A+B+START
+970 A+B+START+SELECT
+980 A+B+START
+990 A+B+START+SELECT
+1000 A+B+START
+1010 A+B+START+SELECT
+1020 A+B+START
+1030 A+B+START+SELECT
+1040 A+B+START
+1050 A+B+START+SELECT
+1060 A+B+START
+1080 A+B
+1110 START
+1160 -
+1610 START
+1670 -

@@ -1,0 +1,23 @@
+; PRG bank 15, mapped at $E000-$FFFF
+.include "common.inc"
+
+.segment "BANK15"
+
+.include "bank15/video.asm"
+.include "bank15/frame.asm"
+.include "bank15/irq.asm"
+.include "bank15/slots.asm"
+.include "bank15/kill_handlers.asm"
+.include "bank15/items.asm"
+.include "bank15/enemy_fire.asm"
+.include "bank15/score_clock.asm"
+.include "bank15/math.asm"
+.include "bank15/player.asm"
+.include "bank15/weapons.asm"
+.include "bank15/shots.asm"
+.include "bank15/options.asm"
+.include "bank15/player_explosion.asm"
+.include "bank15/ending_rows.asm"
+.include "bank15/boss_script.asm"
+.include "bank15/fixed_data.asm"
+.include "bank15/vectors.asm"

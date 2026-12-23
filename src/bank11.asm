@@ -1,0 +1,23 @@
+; PRG bank 11, mapped at $A000-$BFFF
+.include "common.inc"
+
+.segment "BANK11"
+
+.include "bank11/enemies_02.asm"
+.include "bank11/final_boss.asm"
+.include "bank11/enemies_03.asm"
+.include "bank11/boss4_form1_cluster_bomber.asm"
+.include "bank11/enemies_04.asm"
+.include "bank11/serpent_b.asm"
+.include "bank11/enemies_05.asm"
+.include "bank11/boss2_gunship.asm"
+.include "bank11/mini_boss5_hatch.asm"
+.include "bank11/boss1_arms.asm"
+.include "bank11/boss3_laser_whip.asm"
+.include "bank11/mini_boss6_cannon.asm"
+.include "bank11/mini_boss7_warper.asm"
+.include "bank11/boss4_form2_turrets.asm"
+.include "bank11/mini_boss8_beams.asm"
+.include "bank11/mini_boss10_tentacles.asm"
+.include "bank11/mini_boss9_rammer.asm"
+.include "bank11/ending.asm"

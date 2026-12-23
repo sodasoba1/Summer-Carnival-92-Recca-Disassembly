@@ -1,0 +1,3 @@
+# No button: the title screen gives up after about 28 seconds and a recorded demo starts
+# near frame 2300.
+# python3 tools/headless_run.py build/recca.nes --route routes/attract.txt --frames N --out build/log.json

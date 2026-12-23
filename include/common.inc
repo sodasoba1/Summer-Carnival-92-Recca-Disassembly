@@ -1,0 +1,7 @@
+.include "hardware.inc"
+.include "ram.inc"
+.include "constants.inc"
+.include "data.inc"
+.include "script.inc"
+.include "sound.inc"
+.include "globals.inc"

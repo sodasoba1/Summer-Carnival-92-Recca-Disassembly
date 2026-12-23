@@ -1,0 +1,16 @@
+# Leave the title screen with A and start a normal game (frame 765), then move and fire the
+# options.
+# python3 tools/headless_run.py build/recca.nes --route routes/level_start.txt --frames N --out build/log.json
+700 A
+710 -
+800 RIGHT
+900 -
+910 RIGHT+A
+950 -
+960 -
+1000 LEFT
+1050 -
+1060 A
+1100 -
+1110 RIGHT+A
+1160 -

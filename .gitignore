@@ -1,0 +1,9 @@
+# built from your own ROM; never commit
+/original/
+/assets/
+/build/
+/edit/
+*.nes
+*.sav
+/_OLDFILES/
+__pycache__/

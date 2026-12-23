@@ -1,0 +1,20 @@
+; PRG bank 10, mapped at $8000-$9FFF
+.include "common.inc"
+
+.segment "BANK10"
+
+.include "bank10/player_tables.asm"
+.include "bank10/enemy_frames.asm"
+.include "bank10/enemy_handlers.asm"
+.include "bank10/bullet_tables.asm"
+.include "bank10/metasprites.asm"
+.include "bank10/objects.asm"
+.include "bank10/enemy_shots.asm"
+.include "bank10/explosions.asm"
+.include "bank10/bullets.asm"
+.include "bank10/projectiles.asm"
+.include "bank10/enemy_movement.asm"
+.include "bank10/banner_text.asm"
+.include "bank10/enemy_accel.asm"
+.include "bank10/sprite_draw.asm"
+.include "bank10/enemies_01.asm"

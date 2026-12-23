@@ -1,0 +1,14 @@
+# Hidden stage select in the sound test: hold A+B+Start, press Select twice, start Stage 3.
+# python3 tools/headless_run.py build/recca.nes --route routes/level_select_stage3.txt --frames N --out build/log.json
+700 A+B+START
+720 A+B+START+SELECT
+800 A+B+START
+850 A+B+START+SELECT
+860 A+B+START
+900 A+B+START+SELECT
+910 A+B+START
+950 A+B
+1000 START
+1050 -
+1500 START
+1560 -
