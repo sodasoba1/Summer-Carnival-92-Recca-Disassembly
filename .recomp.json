@@ -1,0 +1,21 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Summer Carnival '92: Recca",
+  "wikidata": "Q4048088",
+  "system": "NES",
+  "type": "decomp",
+  "status": "complete",
+  "targets": ["NES"],
+  "toolchain": "ca65",
+  "approach": "Commented, relocatable ca65 disassembly that builds a byte-identical ROM from the user's own dump",
+  "original": {
+    "region": "Japan"
+  },
+  "links": [
+    {
+      "label": "Recca NX, the Switch version that uses this disassembly",
+      "url": "https://github.com/sodasoba1/ReccaNX"
+    }
+  ],
+  "notes": "100% byte for byte, with all routines and tables named. Includes tools for editing graphics and maps. No ROM is included: you need your own dump."
+}
