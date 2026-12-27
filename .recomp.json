@@ -7,7 +7,7 @@
   "status": "complete",
   "targets": ["NES"],
   "toolchain": "ca65",
-  "approach": "Commented, relocatable ca65 disassembly that builds a byte-identical ROM from the user's own dump",
+  "approach": "Commented, relocatable ca65 disassembly that rebuilds the original byte for byte from the user's own copy",
   "original": {
     "region": "Japan"
   },
@@ -17,5 +17,5 @@
       "url": "https://github.com/sodasoba1/ReccaNX"
     }
   ],
-  "notes": "100% byte for byte, with all routines and tables named. Includes tools for editing graphics and maps. No ROM is included: you need your own dump."
+  "notes": "100% byte for byte, with all routines and tables named. Includes tools for editing graphics and maps. You need your own copy of the game."
 }
