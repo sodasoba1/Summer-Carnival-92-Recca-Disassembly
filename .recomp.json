@@ -17,5 +17,9 @@
       "url": "https://github.com/sodasoba1/ReccaNX"
     }
   ],
+  "maintainers": [
+    { "name": "sodasoba1", "link": "https://github.com/sodasoba1" }
+  ],
+  "help": ["Better names, comments and corrections"],
   "notes": "100% byte for byte, with all routines and tables named. Includes tools for editing graphics and maps. You need your own copy of the game."
 }
